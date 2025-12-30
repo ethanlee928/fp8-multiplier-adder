@@ -37,3 +37,32 @@ IEEE 754-2019: IEEE Standard for Floating-Point Arithmetic:
 - [NVIDIA Blog -- FP8](https://developer.nvidia.com/blog/floating-point-8-an-introduction-to-efficient-lower-precision-ai-training/)
 - [NVIDIA Docs -- FP8 Primer](https://docs.nvidia.com/deeplearning/transformer-engine/user-guide/examples/fp8_primer.html)
 - [NVIDIA Blog -- NVFP4](https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/)
+
+## Simulation with Testbench
+
+```bash
+# FP8 Multiplier
+make compile-mul
+
+# FP8 Adder
+make compile-add
+
+# Run simulation
+make sim
+
+# Cleanup artifacts
+make clean
+```
+
+- Click on `Signal List` -> Select signals -> Right Click -> `New Wave View`
+- Click on Green right arrow -> simulation.
+
+### Results
+
+![FP8 Adder](images/fp8-add.png)
+
+_Figure 1: Testbench Waveform for the FP8 Adder._
+
+![FP8 Multiplier](images/fp8-mul.png)
+
+_Figure 2: Testbench Waveform for the FP8 Multiplier._
